@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - Goldarooz World</title>
+    <link rel='shortcut icon' type='image/x-icon' href='favicon.ico' />
+    <meta name="description" content="Goldarooz World Terms of Service: Rules, guidelines, and responsibilities for users of our platform.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+   <style>
+        :root {
+            --deep-plum: #2D1B42;           /* Deep Plum */
+            --royal-purple: #4A2C6D;        /* Royal Purple */
+            --rose-gold: #C89B7B;           /* Rose Gold */
+            --soft-cream: #F8F4F0;          /* Soft Cream */
+            --midnight: #0A1620;            /* Midnight */
+            --gradient-primary: linear-gradient(135deg, var(--rose-gold) 0%, #E8C4A4 100%);
+            --gradient-secondary: linear-gradient(135deg, var(--royal-purple) 0%, #6B4C8C 100%);
+            --gradient-dark: linear-gradient(135deg, #1A1029 0%, #2D1B42 100%);
+            --shadow-rose: 0 6px 24px rgba(200, 155, 123, 0.3);
+            --shadow-purple: 0 6px 24px rgba(74, 44, 109, 0.3);
+            --shadow-dark: 0 12px 36px rgba(0, 0, 0, 0.6);
+            --border-radius: 16px;
+            --border-radius-lg: 24px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: var(--soft-cream);
+            background-color: var(--midnight);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 1.2rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Age Disclaimer */
+        .age-notice {
+            background: var(--gradient-primary);
+            color: var(--midnight);
+            text-align: center;
+            padding: 10px 0;
+            font-weight: 600;
+            font-size: 14px;
+            position: relative;
+            z-index: 1001;
+        }
+
+        /* Header Styles */
+        header {
+            position: fixed;
+            top: 30px;
+            left: 0;
+            width: 100%;
+            padding: 15px 0;
+            z-index: 1000;
+            transition: all 0.3s ease;
+            background: rgba(19, 42, 59, 0.85);
+            backdrop-filter: blur(12px);
+        }
+
+        header.scrolled {
+            top: 0;
+            background-color: rgba(19, 42, 59, 0.95);
+            padding: 15px 0;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 26px;
+            font-weight: 800;
+            color: var(--rose-gold);
+            text-decoration: none;
+            font-family: 'Poppins', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+        }
+
+        .logo-img {
+            width: 46px;
+            height: 46px;
+            margin-right: 14px;
+            background: var(--gradient-primary);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .logo-img::before {
+            content: '';
+            position: absolute;
+            width: 22px;
+            height: 22px;
+            background: var(--rose-gold);
+            border-radius: 50%;
+            top: 6px;
+            left: 6px;
+            opacity: 0.8;
+        }
+
+        .logo-img::after {
+            content: '';
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            background: var(--soft-cream);
+            border-radius: 50%;
+            bottom: 6px;
+            right: 6px;
+            opacity: 0.8;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 36px;
+        }
+
+        .nav-link {
+            color: var(--soft-cream);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: relative;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+        }
+
+        .nav-link:hover {
+            color: var(--rose-gold);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: var(--gradient-primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--soft-cream);
+            font-size: 1.6rem;
+            cursor: pointer;
+            z-index: 1002;
+        }
+
+        /* Page Header */
+        .page-header {
+            position: relative;
+            height: 50vh;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+            padding-top: 100px;
+        }
+
+        .page-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-dark);
+            opacity: 0.92;
+            z-index: -1;
+        }
+
+        .page-header-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -2;
+            background: url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+        }
+
+        .page-header-content {
+            max-width: 900px;
+            padding: 0 20px;
+            z-index: 2;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        .page-heading {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1.8rem;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-transform: uppercase;
+            letter-spacing: 2.4px;
+            text-shadow: 0 0 20px rgba(200, 155, 123, 0.5);
+        }
+
+        .page-subheading {
+            font-size: 1.2rem;
+            font-weight: 300;
+            color: var(--soft-cream);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Disclaimer Content */
+        .disclaimer-section {
+            padding: 80px 0;
+            background-color: var(--midnight);
+        }
+
+        .disclaimer-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(19, 42, 59, 0.5);
+            backdrop-filter: blur(12px);
+            border-radius: var(--border-radius-lg);
+            padding: 40px;
+            box-shadow: var(--shadow-dark);
+            border: 1px solid rgba(200, 155, 123, 0.15);
+        }
+
+        .disclaimer-intro {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid var(--rose-gold);
+        }
+
+        .disclaimer-intro p {
+            font-size: 1.1rem;
+            color: var(--soft-cream);
+        }
+
+        .disclaimer-item {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: rgba(19, 42, 59, 0.3);
+            border-radius: var(--border-radius);
+            transition: all 0.3s ease;
+        }
+
+        .disclaimer-item:hover {
+            background: rgba(19, 42, 59, 0.5);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-purple);
+        }
+
+        .disclaimer-title {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            color: var(--rose-gold);
+        }
+
+        .disclaimer-icon {
+            margin-right: 15px;
+            font-size: 1.5rem;
+            width: 40px;
+            height: 40px;
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--midnight);
+        }
+
+        .disclaimer-content p {
+            margin-bottom: 10px;
+            color: var(--soft-cream);
+        }
+
+        .disclaimer-content ul {
+            padding-left: 20px;
+            margin: 15px 0;
+        }
+
+        .disclaimer-content li {
+            margin-bottom: 8px;
+            position: relative;
+        }
+
+        .disclaimer-content li::before {
+            content: '•';
+            color: var(--rose-gold);
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+
+        .disclaimer-note {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background: rgba(200, 155, 123, 0.1);
+            border-radius: var(--border-radius);
+            border-left: 4px solid var(--rose-gold);
+        }
+
+        .disclaimer-note p {
+            font-style: italic;
+            color: var(--soft-cream);
+        }
+
+        /* Footer */
+        footer {
+            background-color: rgba(19, 42, 59, 0.95);
+            color: var(--soft-cream);
+            padding: 70px 0 36px;
+            position: relative;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" opacity="0.04"><defs><pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="10" y2="10" stroke="%23C89B7B" stroke-width="0.5" /></pattern></defs><rect width="100" height="100" fill="url(%23lines)" /></svg>') repeat;
+            z-index: 0;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-column h3 {
+            font-size: 1.25rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+            color: var(--rose-gold);
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 3px;
+            background: var(--gradient-primary);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: var(--soft-cream);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--rose-gold);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--soft-cream);
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--gradient-primary);
+            color: var(--midnight);
+            transform: translateY(-3px);
+        }
+
+        .legal-notice {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: var(--border-radius);
+            margin-top: 30px;
+            font-size: 0.9rem;
+            text-align: center;
+            color: var(--soft-cream);
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--soft-cream);
+            font-size: 0.9rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 968px) {
+            .nav-menu {
+                gap: 24px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .page-heading {
+                font-size: 2.5rem;
+            }
+            
+            .page-subheading {
+                font-size: 1.1rem;
+            }
+            
+            .disclaimer-container {
+                padding: 30px 20px;
+            }
+            
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                left: -100%;
+                flex-direction: column;
+                background-color: rgba(19, 42, 59, 0.95);
+                width: 100%;
+                height: 100vh;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+                padding: 100px 0 30px;
+                gap: 0;
+                z-index: 1000;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-menu li {
+                margin: 18px 0;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .footer-column h3::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Age Notice -->
+    <div class="age-notice">
+        <div class="container">
+            <p>GOLDAROOZ.WORLD IS A SOCIAL ENTERTAINMENT HUB - YOU MUST BE 18+ TO ACCESS OUR CONTENT</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-img">
+                    <i class="fas fa-crown"></i>
+                </div>
+                GOLDAROOZ.WORLD
+            </a>
+            
+            <button class="mobile-menu-btn" aria-label="Toggle navigation menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="play.html" class="nav-link">Enter Now</a></li>
+                <li><a href="disclaimer.html" class="nav-link">Disclaimer</a></li>
+                <li><a href="terms.html" class="nav-link">Terms</a></li>
+                <li><a href="privacy.html" class="nav-link">Privacy</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-background" aria-hidden="true"></div>
+        <div class="page-header-content">
+            <h1 class="page-heading">Terms of Service</h1>
+            <p class="page-subheading">Rules, responsibilities, and guidelines for using Goldarooz World responsibly and safely.</p>
+        </div>
+    </section>
+
+    <!-- Terms Content -->
+    <section class="disclaimer-section">
+        <div class="container">
+            <div class="disclaimer-container">
+                <div class="disclaimer-intro">
+                    <h2>Welcome to Goldarooz World</h2>
+                    <p>These Terms of Service govern your use of our platform. By accessing or using our website, you agree to comply with these terms. Please read carefully before participating in our services.</p>
+                </div>
+
+                <div class="disclaimer-item">
+                    <div class="disclaimer-title">
+                        <div class="disclaimer-icon">
+                            <i class="fas fa-user-check"></i>
+                        </div>
+                        <h3>Account Responsibility</h3>
+                    </div>
+                    <div class="disclaimer-content">
+                        <p>Users are responsible for maintaining the confidentiality of their account credentials. You agree to notify us immediately of any unauthorized use of your account.</p>
+                        <p>Accounts may not be shared or transferred without prior written permission from Goldarooz World.</p>
+                    </div>
+                </div>
+
+                <div class="disclaimer-item">
+                    <div class="disclaimer-title">
+                        <div class="disclaimer-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Prohibited Activities</h3>
+                    </div>
+                    <div class="disclaimer-content">
+                        <ul>
+                            <li>Engaging in illegal or fraudulent activities</li>
+                            <li>Posting or sharing offensive, abusive, or harmful content</li>
+                            <li>Attempting to disrupt platform operations</li>
+                            <li>Accessing the platform for commercial resale without permission</li>
+                            <li>Violating intellectual property or privacy rights of others</li>
+                        </ul>
+                        <p>Violation of these rules may result in suspension or termination of your account.</p>
+                    </div>
+                </div>
+
+                <div class="disclaimer-item">
+                    <div class="disclaimer-title">
+                        <div class="disclaimer-icon">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <h3>Content Ownership</h3>
+                    </div>
+                    <div class="disclaimer-content">
+                        <p>All content on Goldarooz World, including graphics, logos, designs, and text, is owned or licensed by us. Users may not reproduce, modify, distribute, or create derivative works without explicit permission.</p>
+                        <p>You retain ownership of content you upload, but grant Goldarooz World a license to display it for platform purposes.</p>
+                    </div>
+                </div>
+
+                <div class="disclaimer-item">
+                    <div class="disclaimer-title">
+                        <div class="disclaimer-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <h3>Limitation of Liability</h3>
+                    </div>
+                    <div class="disclaimer-content">
+                        <p>Goldarooz World is provided “as is.” We are not responsible for:</p>
+                        <ul>
+                            <li>Any direct, indirect, or incidental damages from platform use</li>
+                            <li>Loss of data, profits, or personal content</li>
+                            <li>Third-party actions or content on the platform</li>
+                        </ul>
+                        <p>We strongly encourage responsible and informed participation.</p>
+                    </div>
+                </div>
+
+                <div class="disclaimer-item">
+                    <div class="disclaimer-title">
+                        <div class="disclaimer-icon">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                        <h3>Changes to Terms</h3>
+                    </div>
+                    <div class="disclaimer-content">
+                        <p>Goldarooz World reserves the right to modify these Terms of Service at any time. Updated terms will be posted on this page. Continued use of the platform constitutes acceptance of the revised terms.</p>
+                    </div>
+                </div>
+
+                <div class="disclaimer-note">
+                    <p><strong>Note:</strong> By using Goldarooz World, you confirm that you understand and agree to these terms. If you do not agree, please refrain from accessing the platform.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <center>
+        <div class="responsible-entertainment">
+            <h5>Goldarooz.world Commitment: Enjoy Responsibly</h5>
+            <div class="responsible-logos">
+                <a href="#" target="_blank">
+                    <img src="data:image/svg+xml;utf8,
+                    <svg xmlns='http://www.w3.org/2000/svg' width='100' height='40'>
+                        <rect width='100' height='40' fill='%23132A3B' rx='5'/>
+                        <text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle'
+                        font-family='Arial' font-size='10' fill='%23D4A017'>Enjoy Responsibly</text>
+                    </svg>" alt="Enjoy Responsibly">
+                </a>
+                <a href="#" target="_blank">
+                    <img src="data:image/svg+xml;utf8,
+                    <svg xmlns='http://www.w3.org/2000/svg' width='100' height='40'>
+                        <rect width='100' height='40' fill='%23132A3B' rx='5'/>
+                        <text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle'
+                        font-family='Arial' font-size='10' fill='%23D4A017'>18+ Only</text>
+                    </svg>" alt="18+ only">
+                </a>
+                <a href="#" target="_blank">
+                    <img src="data:image/svg+xml;utf8,
+                    <svg xmlns='http://www.w3.org/2000/svg' width='100' height='40'>
+                        <rect width='100' height='40' fill='%23132A3B' rx='5'/>
+                        <text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle'
+                        font-family='Arial' font-size='10' fill='%23D4A017'>Privacy First</text>
+                    </svg>" alt="Privacy First">
+                </a>
+            </div>
+        </div>
+    </center><br>
+
+    <!-- Footer -->
+   <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand Column -->
+                <div class="footer-column">
+                    <h3 class="footer-logo">Goldarooz.world</h3>
+                    <p class="footer-description">
+                        Experience next-level social entertainment – immersive virtual interactions, creative expression, and global connections designed exclusively for adults.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-column">
+                    <h3>Quick Access</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="play.html">Enter Platform</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#experiences">Featured Experiences</a></li>
+                        <li><a href="#features">Platform Benefits</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal & Policies -->
+                <div class="footer-column">
+                    <h3>Legal Information</h3>
+                    <ul class="footer-links">
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                        <li><a href="#">Responsible Participation</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div class="footer-column">
+                    <h3>Customer Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li>Email: <a href="mailto:support@goldarooz.world">support@goldarooz.world</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Legal Notice -->
+            <div class="legal-notice">
+                <p><strong>Important Notice:</strong> Goldarooz.world is exclusively for audiences aged 18+ only. All content is provided for entertainment purposes only. Participate responsibly.</p>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2025 Goldarooz.world. Premium Social Entertainment Platform. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelector('.nav-menu');
+        menuBtn.addEventListener('click', () => navMenu.classList.toggle('active'));
+
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) header.classList.add('scrolled');
+            else header.classList.remove('scrolled');
+        });
+    </script>
+</body>
+</html>
